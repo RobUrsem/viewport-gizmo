@@ -1,6 +1,6 @@
 {
-  "name": "@dexvis/viewport-gizmo",
-  "version": "0.1.0",
+  "name": "@equityeng/viewport-gizmo",
+  "version": "3.0.0",
   "description": "Interactive camera-orientation cube for three.js viewports. Fork of three-viewport-gizmo: cube-only, WebGPURenderer support, configurable view orientations (HENP/CAD axis conventions), roll and home controls.",
   "type": "module",
   "publishConfig": {
@@ -19,7 +19,6 @@
   ],
   "scripts": {
     "build": "tsdown",
-    "prepare": "npm run build",
     "dev": "tsdown --watch",
     "test": "vitest run",
     "prepublishOnly": "npm run build",
